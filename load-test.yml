@@ -1,0 +1,27 @@
+config:
+  target: 'http://localhost:3003'
+  phases:
+    - duration: 60
+      arrivalRate: 10
+      name: Warm up
+    - duration: 120
+      arrivalRate: 20
+      rampTo: 50
+      name: Ramp up load
+    - duration: 60
+      arrivalRate: 50
+      name: Sustained load
+  defaults:
+    headers:
+      Content-Type: application/json
+
+scenarios:
+  - flow:
+      - get:
+          url: '/api/books?page=1&limit=10'
+      - get:
+          url: '/api/categories'
+      - get:
+          url: '/api/books/popular'
+      - get:
+          url: '/api/library/stats'

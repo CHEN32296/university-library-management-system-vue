@@ -1,0 +1,13 @@
+{
+  "version": "0.2",
+  "language": "en",
+  "words": [
+    "UUIDV",
+    "qrcode"
+  ],
+  "ignorePaths": [
+    "node_modules/**",
+    "dist/**",
+    "*.db"
+  ]
+}

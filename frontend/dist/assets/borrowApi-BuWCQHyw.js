@@ -1,0 +1,1 @@
+import{a as o}from"./api-BNXqLyGz.js";const e=r=>o.post("/borrow/borrow",{bookId:r}),s=r=>o.post("/borrow/reserve",{bookId:r}),n=r=>o.get("/borrow/history",{params:r}),w=()=>o.get("/borrow/current"),a=r=>o.post("/borrow/return",{borrowRecordId:r}),u=r=>o.post(`/borrow/renew/${r}`);export{u as a,e as b,a as c,n as d,w as g,s as r};

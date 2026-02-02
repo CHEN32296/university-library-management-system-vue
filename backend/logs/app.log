@@ -1,0 +1,1300 @@
+{"level":"info","message":"🔌 正在使用MySQL数据库","timestamp":"2026-01-14 15:54:13"}
+{"0":"A","1":"c","10":"i","11":"e","12":"d","13":" ","14":"f","15":"o","16":"r","17":" ","18":"u","19":"s","2":"c","20":"e","21":"r","22":" ","23":"'","24":"r","25":"o","26":"o","27":"t","28":"'","29":"@","3":"e","30":"'","31":"l","32":"o","33":"c","34":"a","35":"l","36":"h","37":"o","38":"s","39":"t","4":"s","40":"'","41":" ","42":"(","43":"u","44":"s","45":"i","46":"n","47":"g","48":" ","49":"p","5":"s","50":"a","51":"s","52":"s","53":"w","54":"o","55":"r","56":"d","57":":","58":" ","59":"Y","6":" ","60":"E","61":"S","62":")","7":"d","8":"e","9":"n","level":"error","message":"数据库连接失败:","timestamp":"2026-01-14 15:54:40"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-14 15:54:48"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-14 15:54:49"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-14 15:54:55"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-14 15:54:55"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-14 15:54:55"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-14 15:59:45"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-14 15:59:46"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-14 15:59:46"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-14 15:59:46"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-14 15:59:46"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-14 16:13:06"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-14 16:13:07"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-14 16:13:07"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-14 16:13:21"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-14 16:13:21"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-14 16:13:21"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-14 16:13:21"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-14 16:13:21"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-14 16:15:47"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-14 16:15:47"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-14 16:15:47"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-14 16:15:53"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-14 16:15:54"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-14 16:15:54"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-14 16:15:54"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-14 16:15:54"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-14 16:15:54"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-14 16:15:54"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-14 16:15:54"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-14 16:16:50"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-14 16:16:51"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-14 16:16:51"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-14 16:16:51"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-14 16:16:51"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-14 16:17:30"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-14 16:17:31"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-14 16:17:31"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-14 16:17:31"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-14 16:17:31"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-14 16:17:30"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-14 16:17:31"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-14 16:17:31"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-14 16:17:30"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-14 16:17:31"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-14 16:17:30"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-14 16:17:31"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-14 16:17:31"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-14 16:17:31"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-14 16:18:12"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-14 16:18:13"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-14 16:18:13"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-14 16:18:13"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-14 16:18:13"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-14 16:18:19","username":"chenchen"}
+{"error":"SQLITE_ERROR: no such column: deletedAt","level":"error","message":"登录失败","stack":"Error\n    at Database.<anonymous> (G:\\大学图书馆管理系统Vue\\backend\\node_modules\\sequelize\\lib\\dialects\\sqlite\\query.js:185:27)\n    at G:\\大学图书馆管理系统Vue\\backend\\node_modules\\sequelize\\lib\\dialects\\sqlite\\query.js:183:50\n    at new Promise (<anonymous>)\n    at Query.run (G:\\大学图书馆管理系统Vue\\backend\\node_modules\\sequelize\\lib\\dialects\\sqlite\\query.js:183:12)\n    at G:\\大学图书馆管理系统Vue\\backend\\node_modules\\sequelize\\lib\\sequelize.js:315:28\n    at async SQLiteQueryInterface.select (G:\\大学图书馆管理系统Vue\\backend\\node_modules\\sequelize\\lib\\dialects\\abstract\\query-interface.js:407:12)\n    at async User.findAll (G:\\大学图书馆管理系统Vue\\backend\\node_modules\\sequelize\\lib\\model.js:1140:21)\n    at async User.findOne (G:\\大学图书馆管理系统Vue\\backend\\node_modules\\sequelize\\lib\\model.js:1240:12)\n    at async G:\\大学图书馆管理系统Vue\\backend\\routes\\userRoutes.js:66:18","timestamp":"2026-01-14 16:18:20","username":"chenchen"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-14 16:18:48"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-14 16:18:48"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-14 16:18:49"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-14 16:18:49"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-14 16:18:48"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-14 16:18:49"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-14 16:18:49"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-14 16:18:49"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-14 16:18:49"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-14 16:18:49"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-14 16:18:49"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-14 16:18:49"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-14 16:18:49"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-14 16:18:49"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-14 16:19:27"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-14 16:19:27"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-14 16:19:27"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-14 16:19:27"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-14 16:19:27"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-14 16:19:35","username":"chenchen"}
+{"error":"SQLITE_ERROR: no such column: deletedAt","level":"error","message":"登录失败","stack":"Error\n    at Database.<anonymous> (G:\\大学图书馆管理系统Vue\\backend\\node_modules\\sequelize\\lib\\dialects\\sqlite\\query.js:185:27)\n    at G:\\大学图书馆管理系统Vue\\backend\\node_modules\\sequelize\\lib\\dialects\\sqlite\\query.js:183:50\n    at new Promise (<anonymous>)\n    at Query.run (G:\\大学图书馆管理系统Vue\\backend\\node_modules\\sequelize\\lib\\dialects\\sqlite\\query.js:183:12)\n    at G:\\大学图书馆管理系统Vue\\backend\\node_modules\\sequelize\\lib\\sequelize.js:315:28\n    at async SQLiteQueryInterface.select (G:\\大学图书馆管理系统Vue\\backend\\node_modules\\sequelize\\lib\\dialects\\abstract\\query-interface.js:407:12)\n    at async User.findAll (G:\\大学图书馆管理系统Vue\\backend\\node_modules\\sequelize\\lib\\model.js:1140:21)\n    at async User.findOne (G:\\大学图书馆管理系统Vue\\backend\\node_modules\\sequelize\\lib\\model.js:1240:12)\n    at async G:\\大学图书馆管理系统Vue\\backend\\routes\\userRoutes.js:66:18","timestamp":"2026-01-14 16:19:35","username":"chenchen"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-14 16:48:00"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-14 16:48:01"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-14 16:48:01"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-14 16:48:01"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-14 16:48:01"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-14 16:48:21"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-14 16:48:43","username":"chenchen"}
+{"level":"info","message":"登录成功","timestamp":"2026-01-14 16:48:43","userId":"5939db75-cce9-4874-b0be-8b41ca9add6c","username":"chenchen"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-14 17:37:09","username":"chenchen"}
+{"level":"info","message":"登录成功","timestamp":"2026-01-14 17:37:09","userId":"5939db75-cce9-4874-b0be-8b41ca9add6c","username":"chenchen"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-14 17:38:19","username":"chenchen"}
+{"level":"info","message":"登录成功","timestamp":"2026-01-14 17:38:19","userId":"5939db75-cce9-4874-b0be-8b41ca9add6c","username":"chenchen"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-14 17:38:28","username":"chenchen"}
+{"level":"info","message":"登录成功","timestamp":"2026-01-14 17:38:28","userId":"5939db75-cce9-4874-b0be-8b41ca9add6c","username":"chenchen"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-14 17:58:51"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-14 17:58:52"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-14 17:58:52"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-14 17:58:52"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-14 17:58:52"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-14 18:00:40"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-14 18:05:17"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-14 18:07:08"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-14 18:07:09"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-14 18:07:09"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-14 18:07:09"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-14 18:07:09"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-14 18:07:12"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-14 18:08:48"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-14 18:08:49"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-14 18:08:49"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-14 18:08:49"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-14 18:08:49"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-14 18:09:13"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-14 18:09:25"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-14 18:09:38"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-14 18:09:40"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-14 18:09:41"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-14 18:09:41"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-14 18:09:41"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-14 18:09:41"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-14 18:10:05"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-14 18:10:06"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-14 18:10:06"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-14 18:10:06"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-14 18:10:06"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-14 18:10:21"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-14 18:10:22"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-14 18:10:22"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-14 18:10:22"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-14 18:10:22"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-14 18:10:28"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-14 18:10:34"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-14 23:19:45"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-14 23:19:45"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-14 23:19:45"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-14 23:19:45"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-14 23:19:45"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-14 23:19:55"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-14 23:19:55"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-14 23:19:55"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-14 23:19:55"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-14 23:19:55"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-14 23:34:03"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-14 23:34:39"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-14 23:34:39"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-14 23:34:39"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-14 23:34:39"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-14 23:37:27"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-14 23:37:28"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-14 23:37:28"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-14 23:37:28"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-14 23:37:28"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-15 16:00:48"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-15 16:01:16"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-15 16:01:16"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-15 16:01:16"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-15 16:01:16"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-15 16:08:13","username":"chenchen"}
+{"level":"info","message":"登录成功","timestamp":"2026-01-15 16:08:13","userId":"5939db75-cce9-4874-b0be-8b41ca9add6c","username":"chenchen"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 13:47:58"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-17 13:48:32"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-17 13:48:32"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-17 13:48:32"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-17 13:48:32"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-17 13:50:21","username":"chenchen"}
+{"level":"info","message":"登录成功","timestamp":"2026-01-17 13:50:21","userId":"5939db75-cce9-4874-b0be-8b41ca9add6c","username":"chenchen"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-17 13:51:04","username":"chenchen"}
+{"level":"info","message":"登录成功","timestamp":"2026-01-17 13:51:04","userId":"5939db75-cce9-4874-b0be-8b41ca9add6c","username":"chenchen"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 14:15:06"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-17 14:15:07"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-17 14:15:07"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-17 14:15:07"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-17 14:15:07"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 14:15:27"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-17 14:15:28"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-17 14:15:28"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-17 14:15:28"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-17 14:15:28"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 14:30:46"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-17 14:30:47"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-17 14:30:47"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-17 14:30:47"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-17 14:30:47"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 14:30:59"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-17 14:31:01"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-17 14:31:01"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-17 14:31:01"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-17 14:31:01"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 14:31:35"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-17 14:31:36"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-17 14:31:37"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-17 14:31:37"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-17 14:31:37"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 14:32:21"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-17 14:32:22"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-17 14:32:22"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-17 14:32:22"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-17 14:32:22"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 14:32:22"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 14:32:37"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 14:40:16"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-17 14:40:17"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-17 14:40:17"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-17 14:40:17"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-17 14:40:17"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 14:40:26"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-17 14:40:27"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-17 14:40:27"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-17 14:40:27"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-17 14:40:27"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 14:40:54"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-17 14:40:55"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-17 14:40:55"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-17 14:40:55"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-17 14:40:55"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-17 14:48:51","username":"2106430110"}
+{"level":"info","message":"登录成功","timestamp":"2026-01-17 14:48:51","userId":"452d75dc-e8bc-46a4-a194-331b2f145443","username":"2106430110"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 14:52:33"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 14:53:26"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 14:54:21"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 14:54:21"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-17 14:54:22"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-17 14:54:22"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-17 14:54:22"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-17 14:54:22"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 15:30:51"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 15:53:48"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 15:54:11"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 15:54:32"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-17 15:54:34"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-17 15:54:34"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-17 15:54:34"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-17 15:54:34"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 15:54:51"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-17 15:54:52"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-17 15:54:52"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-17 15:54:52"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-17 15:54:52"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 15:57:28"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-17 15:57:30"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-17 15:57:30"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-17 15:57:30"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-17 15:57:30"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-17 15:58:26","username":"2106430121"}
+{"level":"info","message":"登录成功","timestamp":"2026-01-17 15:58:26","userId":"10e399bc-283b-4d3c-bde7-237fafc6c474","username":"2106430121"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 16:00:13"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 16:00:12"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-17 16:00:13"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-17 16:00:13"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-17 16:00:13"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-17 16:00:13"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 16:00:44"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-17 16:00:45"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-17 16:00:45"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-17 16:00:45"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-17 16:00:45"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 16:01:02"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-17 16:01:03"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-17 16:01:03"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-17 16:01:03"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-17 16:01:03"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 16:03:30"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 16:03:47"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 16:11:03"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 16:11:19"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-17 16:15:48","username":"chenchen"}
+{"level":"info","message":"登录成功","timestamp":"2026-01-17 16:15:48","userId":"5939db75-cce9-4874-b0be-8b41ca9add6c","username":"chenchen"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 16:16:39"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 16:17:20"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-17 16:17:21"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-17 16:17:21"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-17 16:17:21"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-17 16:17:21"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 16:17:47"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-17 16:17:49"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-17 16:17:49"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-17 16:17:49"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-17 16:17:49"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 16:17:52"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 16:18:07"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 16:18:40"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 16:19:19"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-17 16:19:21"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-17 16:19:21"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-17 16:19:21"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-17 16:19:21"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 16:19:45"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 16:19:45"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-17 16:19:46"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-17 16:19:46"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-17 16:19:46"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-17 16:19:46"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 16:20:09"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 16:20:09"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-17 16:20:10"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-17 16:20:10"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-17 16:20:10"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-17 16:20:10"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 16:21:00"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 16:21:03"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-17 16:21:04"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-17 16:21:04"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-17 16:21:04"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-17 16:21:04"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 16:21:33"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-17 16:21:34"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-17 16:21:34"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-17 16:21:34"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-17 16:21:34"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 16:21:36"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 16:22:31"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-17 16:22:32"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-17 16:22:32"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-17 16:22:32"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-17 16:22:32"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 16:23:49"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 16:24:28"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 16:24:32"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-17 16:24:33"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-17 16:24:33"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-17 16:24:33"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-17 16:24:33"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 16:25:00"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 16:25:02"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-17 16:25:03"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-17 16:25:03"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-17 16:25:03"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-17 16:25:03"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 16:26:22"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 16:26:23"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-17 16:26:23"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-17 16:26:23"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-17 16:26:23"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-17 16:26:23"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 16:27:02"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-17 16:27:05"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-17 16:27:05"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-17 16:27:05"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-17 16:27:05"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 16:27:09"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 16:27:19"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-17 16:27:21"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-17 16:27:21"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-17 16:27:21"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-17 16:27:21"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 16:27:53"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-17 16:27:55"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-17 16:27:55"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-17 16:27:55"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-17 16:27:55"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 16:27:57"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 16:28:07"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-17 16:28:08"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-17 16:28:08"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-17 16:28:08"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-17 16:28:08"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 16:28:48"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-17 16:28:49"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-17 16:28:49"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-17 16:28:49"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-17 16:28:49"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 16:28:55"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 16:29:08"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-17 16:29:09"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-17 16:29:09"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-17 16:29:09"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-17 16:29:09"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 16:32:25"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 16:32:44"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 16:32:48"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-17 16:32:49"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-17 16:32:49"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-17 16:32:49"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-17 16:32:49"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 16:33:28"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-17 16:33:29"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-17 16:33:29"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-17 16:33:29"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-17 16:33:29"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 16:33:33"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 16:34:37"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-17 16:34:38"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-17 16:34:38"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-17 16:34:38"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-17 16:34:38"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 16:35:11"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-17 16:35:12"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-17 16:35:12"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-17 16:35:12"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-17 16:35:12"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 16:35:35"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-17 16:35:36"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-17 16:35:36"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-17 16:35:36"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-17 16:35:36"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 16:36:04"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-17 16:36:05"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-17 16:36:06"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-17 16:36:06"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-17 16:36:06"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 16:40:44"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 16:40:44"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-17 16:40:46"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-17 16:40:46"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-17 16:40:46"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-17 16:40:46"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 16:46:02"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-17 16:46:04"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-17 16:46:04"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-17 16:46:04"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-17 16:46:04"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 16:46:12"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 16:46:16"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-17 16:46:17"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-17 16:46:17"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-17 16:46:17"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-17 16:46:17"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 16:46:25"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 16:47:11"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-17 16:47:13"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-17 16:47:13"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-17 16:47:13"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-17 16:47:13"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 16:47:19"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 16:47:27"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-17 16:47:28"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-17 16:47:28"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-17 16:47:28"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-17 16:47:28"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 16:49:46"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-17 16:49:47"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-17 16:49:47"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-17 16:49:47"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-17 16:49:47"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-17 16:56:05","username":"2106430110"}
+{"level":"info","message":"登录成功","timestamp":"2026-01-17 16:56:05","userId":"452d75dc-e8bc-46a4-a194-331b2f145443","username":"2106430110"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-17 16:57:26","username":"chenchen"}
+{"level":"info","message":"密码错误","timestamp":"2026-01-17 16:57:26","username":"chenchen"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-17 16:57:38","username":"chenchen"}
+{"level":"info","message":"登录成功","timestamp":"2026-01-17 16:57:38","userId":"5939db75-cce9-4874-b0be-8b41ca9add6c","username":"chenchen"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 17:02:43"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-17 17:02:44"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-17 17:02:44"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-17 17:02:44"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-17 17:02:44"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 17:03:39"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-17 17:03:40"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-17 17:03:40"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-17 17:03:40"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-17 17:03:40"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 17:07:14"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-17 17:07:15"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-17 17:07:15"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-17 17:07:15"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-17 17:07:15"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 17:07:18"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 17:08:17"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 17:08:16"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-17 17:08:18"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-17 17:08:18"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-17 17:08:18"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-17 17:08:18"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 17:08:33"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-17 17:08:34"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-17 17:08:34"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-17 17:08:34"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-17 17:08:34"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 17:08:44"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-17 17:09:01"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-19 13:16:27"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-19 13:17:17"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-19 13:17:18"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-19 13:17:18"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-19 13:17:18"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-19 13:17:20"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-19 13:17:20"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-19 13:17:20"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-19 13:17:20"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-19 13:17:20"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-19 13:17:27"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-19 13:17:28"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-19 13:17:28"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-19 13:18:05"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-19 13:18:05"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-19 13:18:05"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-19 13:18:05"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-19 13:18:05"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-19 13:18:45"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-19 13:18:45"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-19 13:18:45"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-19 13:18:45"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-19 13:18:45"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-19 13:20:55"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-19 13:20:55"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-19 13:20:55"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-19 13:20:55"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-19 13:20:55"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-19 13:20:55"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-19 13:20:55"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-19 13:20:55"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-19 13:20:55"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-19 13:20:56"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-19 13:20:56"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-19 13:21:35"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-19 13:21:36"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-19 13:21:36"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-19 13:21:36"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-19 13:21:36"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-19 13:23:02","username":"2106430110"}
+{"level":"info","message":"登录成功","timestamp":"2026-01-19 13:23:03","userId":"452d75dc-e8bc-46a4-a194-331b2f145443","username":"2106430110"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-19 13:23:59","username":"chenchen"}
+{"level":"info","message":"登录成功","timestamp":"2026-01-19 13:23:59","userId":"5939db75-cce9-4874-b0be-8b41ca9add6c","username":"chenchen"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-19 13:47:37"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-19 13:47:37"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-19 13:47:37"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-19 13:47:37"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-19 13:47:37"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-19 13:47:37"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-19 13:47:37"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-19 13:47:37"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-19 13:47:37"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-19 13:47:38"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-19 13:47:38"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-19 13:47:44"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-19 13:51:58"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-19 13:51:58"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-19 13:51:58"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-19 13:51:58"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-19 13:51:58"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-19 13:51:58"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-19 13:51:58"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-19 13:51:58"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-19 13:51:58"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-19 13:51:58"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-19 13:51:58"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-19 13:55:00"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-19 13:55:01"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-19 13:55:01"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-19 13:55:01"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-19 13:55:01"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-19 13:55:00"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-19 13:55:01"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-19 13:55:01"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-19 13:55:00"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-19 13:55:01"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-19 13:55:01"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-19 13:55:46"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-19 13:55:46"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-19 13:55:46"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-19 13:55:46"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-19 13:55:46"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-19 13:59:24","username":"chenchen"}
+{"level":"info","message":"登录成功","timestamp":"2026-01-19 13:59:24","userId":"5939db75-cce9-4874-b0be-8b41ca9add6c","username":"chenchen"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-19 14:20:09"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-19 14:20:09"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-19 14:20:09"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-19 14:20:09"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-19 14:20:09"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-19 14:20:08"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-19 14:20:08"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-19 14:20:09"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-19 14:20:09"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-19 14:20:09"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-19 14:20:09"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-19 14:20:39"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-19 14:20:39"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-19 14:20:39"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-19 14:20:39"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-19 14:20:39"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-19 14:20:39"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-19 14:20:39"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-19 14:20:40"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-19 14:20:39"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-19 14:20:40"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-19 14:20:40"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-19 14:28:10"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-19 14:28:11"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-19 14:28:11"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-19 14:28:11"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-19 14:28:11"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-19 14:28:10"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-19 14:28:11"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-19 14:28:11"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-19 14:28:10"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-19 14:28:11"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-19 14:28:11"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-19 14:28:44"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-19 14:28:44"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-19 14:28:44"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-19 14:29:21"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-19 14:29:22"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-19 14:29:22"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-19 14:29:22"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-19 14:29:22"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-19 14:35:09"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-19 14:35:10"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-19 14:35:09"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-19 14:35:10"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-19 14:35:10"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-19 14:35:10"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-19 14:35:10"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-19 14:35:10"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-19 14:35:27"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-19 14:35:27"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-19 14:35:27"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-19 14:35:27"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-19 14:35:27"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-19 14:42:11"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-19 14:42:12"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-19 14:42:12"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-19 14:42:12"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-19 14:42:12"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-19 14:42:12"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-19 14:42:12"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-19 14:42:12"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-19 14:42:17"}
+{"level":"info","message":"开始修复数据库表中缺少的deletedAt列...","timestamp":"2026-01-19 14:42:17"}
+{"level":"info","message":"检查表 bookCategories...","timestamp":"2026-01-19 14:42:17"}
+{"level":"info","message":"表 bookCategories 已存在deletedAt列，跳过","timestamp":"2026-01-19 14:42:17"}
+{"level":"info","message":"检查表 books...","timestamp":"2026-01-19 14:42:17"}
+{"level":"info","message":"表 books 已存在deletedAt列，跳过","timestamp":"2026-01-19 14:42:17"}
+{"level":"info","message":"检查表 borrowRecords...","timestamp":"2026-01-19 14:42:17"}
+{"level":"info","message":"表 borrowRecords 已存在deletedAt列，跳过","timestamp":"2026-01-19 14:42:17"}
+{"level":"info","message":"检查表 reservations...","timestamp":"2026-01-19 14:42:17"}
+{"level":"info","message":"表 reservations 已存在deletedAt列，跳过","timestamp":"2026-01-19 14:42:17"}
+{"level":"info","message":"检查表 users...","timestamp":"2026-01-19 14:42:17"}
+{"level":"info","message":"表 users 已存在deletedAt列，跳过","timestamp":"2026-01-19 14:42:17"}
+{"level":"info","message":"检查表 seats...","timestamp":"2026-01-19 14:42:17"}
+{"level":"info","message":"表 seats 已存在deletedAt列，跳过","timestamp":"2026-01-19 14:42:17"}
+{"level":"info","message":"检查表 seatReservations...","timestamp":"2026-01-19 14:42:17"}
+{"level":"info","message":"表 seatReservations 已存在deletedAt列，跳过","timestamp":"2026-01-19 14:42:17"}
+{"level":"info","message":"检查表 messages...","timestamp":"2026-01-19 14:42:17"}
+{"level":"info","message":"表 messages 已存在deletedAt列，跳过","timestamp":"2026-01-19 14:42:17"}
+{"level":"info","message":"检查表 user_messages...","timestamp":"2026-01-19 14:42:17"}
+{"level":"info","message":"表 user_messages 已存在deletedAt列，跳过","timestamp":"2026-01-19 14:42:17"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-19 14:43:03"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-19 14:43:04"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-19 14:43:04"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-19 14:43:04"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-19 14:43:04"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-19 14:48:19"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-19 14:48:19"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-19 14:48:19"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-19 14:48:19"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-19 14:48:19"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-19 14:48:46"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-19 14:48:47"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-19 14:48:47"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-19 14:48:47"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-19 14:48:47"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-19 14:48:47"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-19 14:48:48"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-19 14:48:48"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-19 14:48:52"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-19 14:48:52"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-19 14:48:52"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-19 14:48:52"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-19 14:48:52"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-19 14:48:52"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-19 14:48:53"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-19 14:48:53"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-19 14:48:58"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-19 14:48:59"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-19 14:48:59"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-19 14:48:59"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-19 14:48:59"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-19 14:48:58"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-19 14:48:59"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-19 14:48:59"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-19 14:49:51"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-19 14:49:51"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-19 14:49:50"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-19 14:49:51"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-19 14:49:51"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-19 14:49:51"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-19 14:49:51"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-19 14:49:51"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-19 14:50:23"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-19 14:50:23"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-19 14:50:23"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-19 14:50:23"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-19 14:50:23"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-19 15:21:37","username":"admin"}
+{"level":"info","message":"用户不存在","timestamp":"2026-01-19 15:21:37","username":"admin"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-19 15:21:50","username":"chenchen"}
+{"level":"info","message":"密码错误","timestamp":"2026-01-19 15:21:50","username":"chenchen"}
+{"level":"warn","message":"资源未找到: GET /api/users/register","timestamp":"2026-01-19 15:23:00"}
+{"level":"info","message":"GET /api/users/register 404 1ms","timestamp":"2026-01-19 15:23:00"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-19 15:23:12","username":"testuser"}
+{"level":"info","message":"登录成功","timestamp":"2026-01-19 15:23:12","userId":"d015ec68-b13e-48d3-bad9-5dc1a2af9a9d","username":"testuser"}
+{"level":"warn","message":"资源未找到: GET /api/users/login","timestamp":"2026-01-19 15:23:12"}
+{"level":"info","message":"GET /api/users/login 404 1ms","timestamp":"2026-01-19 15:23:12"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-19 18:08:07","username":"chenchen"}
+{"level":"info","message":"登录成功","timestamp":"2026-01-19 18:08:07","userId":"5939db75-cce9-4874-b0be-8b41ca9add6c","username":"chenchen"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-19 18:08:09","username":"chenchen"}
+{"level":"info","message":"登录成功","timestamp":"2026-01-19 18:08:09","userId":"5939db75-cce9-4874-b0be-8b41ca9add6c","username":"chenchen"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-19 18:13:43","username":"2106430121"}
+{"level":"info","message":"登录成功","timestamp":"2026-01-19 18:13:43","userId":"10e399bc-283b-4d3c-bde7-237fafc6c474","username":"2106430121"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-19 18:21:52"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-19 18:21:52"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-19 18:22:23"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-19 18:22:23"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-19 18:22:23"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-19 18:22:23"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-19 18:22:23"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-19 18:22:23"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-19 18:33:01"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-19 18:33:01"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-19 18:33:01"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-19 18:33:01"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-19 18:33:01"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-19 18:33:01"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-19 18:33:01"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-19 18:33:01"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-19 18:40:45"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-19 18:40:46"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-19 18:40:46"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-19 18:41:12"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-19 18:41:13"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-19 18:41:13"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-19 18:41:41"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-19 18:41:42"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-19 18:41:42"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-19 18:41:42"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-19 18:41:42"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-21 15:29:54"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-21 15:30:25"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-21 15:30:25"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-21 15:30:25"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-21 15:30:25"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-21 15:33:15"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-21 15:33:15"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-21 15:33:16"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-21 15:33:16"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-21 15:33:16"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-21 15:50:06"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-21 15:50:06"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-21 15:50:06"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-21 15:50:32"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-21 15:50:32"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-21 15:50:33"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-21 15:50:33"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-21 15:50:33"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-21 16:09:15","username":"2106430110"}
+{"level":"info","message":"登录成功","timestamp":"2026-01-21 16:09:15","userId":"452d75dc-e8bc-46a4-a194-331b2f145443","username":"2106430110"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-21 16:09:16","username":"2106430110"}
+{"level":"info","message":"登录成功","timestamp":"2026-01-21 16:09:16","userId":"452d75dc-e8bc-46a4-a194-331b2f145443","username":"2106430110"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-21 16:09:17","username":"2106430110"}
+{"level":"info","message":"登录成功","timestamp":"2026-01-21 16:09:17","userId":"452d75dc-e8bc-46a4-a194-331b2f145443","username":"2106430110"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-21 16:09:17","username":"2106430110"}
+{"level":"info","message":"登录成功","timestamp":"2026-01-21 16:09:18","userId":"452d75dc-e8bc-46a4-a194-331b2f145443","username":"2106430110"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-21 16:09:27","username":"chenchen"}
+{"level":"info","message":"登录成功","timestamp":"2026-01-21 16:09:27","userId":"5939db75-cce9-4874-b0be-8b41ca9add6c","username":"chenchen"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-21 16:10:45","username":"chenchen"}
+{"level":"info","message":"登录成功","timestamp":"2026-01-21 16:10:45","userId":"5939db75-cce9-4874-b0be-8b41ca9add6c","username":"chenchen"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-21 16:10:45","username":"chenchen"}
+{"level":"info","message":"登录成功","timestamp":"2026-01-21 16:10:45","userId":"5939db75-cce9-4874-b0be-8b41ca9add6c","username":"chenchen"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-21 16:10:46","username":"chenchen"}
+{"level":"info","message":"登录成功","timestamp":"2026-01-21 16:10:46","userId":"5939db75-cce9-4874-b0be-8b41ca9add6c","username":"chenchen"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-21 16:10:46","username":"chenchen"}
+{"level":"info","message":"登录成功","timestamp":"2026-01-21 16:10:46","userId":"5939db75-cce9-4874-b0be-8b41ca9add6c","username":"chenchen"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-21 16:10:46","username":"chenchen"}
+{"level":"info","message":"登录成功","timestamp":"2026-01-21 16:10:46","userId":"5939db75-cce9-4874-b0be-8b41ca9add6c","username":"chenchen"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-21 16:11:01","username":"2106430110"}
+{"level":"info","message":"登录成功","timestamp":"2026-01-21 16:11:01","userId":"452d75dc-e8bc-46a4-a194-331b2f145443","username":"2106430110"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-21 16:24:45"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-21 16:24:45"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-21 16:24:45"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-21 16:24:45"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-21 16:24:45"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-21 16:38:23"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-21 16:38:24"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-21 16:38:24"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-21 16:38:24"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-21 16:38:24"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-21 16:38:33"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-21 16:38:34"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-21 16:38:34"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-21 16:38:34"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-21 16:38:34"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-21 16:42:20"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-21 16:42:21"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-21 16:42:21"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-21 16:42:21"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-21 16:42:21"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-21 16:42:50"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-21 16:42:51"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-21 16:42:51"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-21 16:42:51"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-21 16:42:51"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-21 16:43:10"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-21 16:43:10"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-21 16:43:10"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-21 16:43:10"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-21 16:43:10"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-21 16:43:30"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-21 16:43:32"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-21 16:43:32"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-21 16:43:32"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-21 16:43:32"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-21 17:30:54"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-21 17:30:55"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-21 17:30:55"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-21 17:50:57"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-21 17:50:57"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-21 17:50:58"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-21 17:50:58"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-21 17:50:58"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-21 17:50:58"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-21 17:50:58"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-21 17:50:58"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-22 15:17:58"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-22 15:18:03"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-22 15:18:28"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-22 15:18:28"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-22 15:18:28"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-22 15:18:28"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-22 15:18:28"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-22 15:18:28"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-22 15:19:08"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-22 15:19:08"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-22 15:19:08"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-22 15:19:08"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-22 15:19:08"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-22 15:30:59"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-22 15:31:00"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-22 15:31:00"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-22 15:31:00"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-22 15:31:00"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-22 15:32:34","username":"chenchen"}
+{"level":"info","message":"登录成功","timestamp":"2026-01-22 15:32:34","userId":"5939db75-cce9-4874-b0be-8b41ca9add6c","username":"chenchen"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-22 15:32:35","username":"chenchen"}
+{"level":"info","message":"登录成功","timestamp":"2026-01-22 15:32:35","userId":"5939db75-cce9-4874-b0be-8b41ca9add6c","username":"chenchen"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-22 15:32:36","username":"chenchen"}
+{"level":"info","message":"登录成功","timestamp":"2026-01-22 15:32:36","userId":"5939db75-cce9-4874-b0be-8b41ca9add6c","username":"chenchen"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-22 15:32:36","username":"chenchen"}
+{"level":"info","message":"登录成功","timestamp":"2026-01-22 15:32:36","userId":"5939db75-cce9-4874-b0be-8b41ca9add6c","username":"chenchen"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-22 15:32:36","username":"chenchen"}
+{"level":"info","message":"登录成功","timestamp":"2026-01-22 15:32:37","userId":"5939db75-cce9-4874-b0be-8b41ca9add6c","username":"chenchen"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-22 15:34:32"}
+{"level":"info","message":"开始修复数据库表中缺少的deletedAt列...","timestamp":"2026-01-22 15:34:33"}
+{"level":"info","message":"检查表 bookCategories...","timestamp":"2026-01-22 15:34:33"}
+{"level":"info","message":"表 bookCategories 已存在deletedAt列，跳过","timestamp":"2026-01-22 15:34:33"}
+{"level":"info","message":"检查表 books...","timestamp":"2026-01-22 15:34:33"}
+{"level":"info","message":"表 books 已存在deletedAt列，跳过","timestamp":"2026-01-22 15:34:33"}
+{"level":"info","message":"检查表 borrowRecords...","timestamp":"2026-01-22 15:34:33"}
+{"level":"info","message":"表 borrowRecords 已存在deletedAt列，跳过","timestamp":"2026-01-22 15:34:33"}
+{"level":"info","message":"检查表 reservations...","timestamp":"2026-01-22 15:34:33"}
+{"level":"info","message":"表 reservations 已存在deletedAt列，跳过","timestamp":"2026-01-22 15:34:33"}
+{"level":"info","message":"检查表 users...","timestamp":"2026-01-22 15:34:33"}
+{"level":"info","message":"表 users 已存在deletedAt列，跳过","timestamp":"2026-01-22 15:34:33"}
+{"level":"info","message":"检查表 seats...","timestamp":"2026-01-22 15:34:33"}
+{"level":"info","message":"表 seats 已存在deletedAt列，跳过","timestamp":"2026-01-22 15:34:33"}
+{"level":"info","message":"检查表 seatReservations...","timestamp":"2026-01-22 15:34:33"}
+{"level":"info","message":"表 seatReservations 已存在deletedAt列，跳过","timestamp":"2026-01-22 15:34:33"}
+{"level":"info","message":"检查表 messages...","timestamp":"2026-01-22 15:34:33"}
+{"level":"info","message":"表 messages 已存在deletedAt列，跳过","timestamp":"2026-01-22 15:34:33"}
+{"level":"info","message":"检查表 user_messages...","timestamp":"2026-01-22 15:34:33"}
+{"level":"info","message":"表 user_messages 已存在deletedAt列，跳过","timestamp":"2026-01-22 15:34:33"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-22 15:36:41","username":"chenchen"}
+{"level":"info","message":"登录成功","timestamp":"2026-01-22 15:36:41","userId":"5939db75-cce9-4874-b0be-8b41ca9add6c","username":"chenchen"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-22 15:36:42","username":"chenchen"}
+{"level":"info","message":"登录成功","timestamp":"2026-01-22 15:36:42","userId":"5939db75-cce9-4874-b0be-8b41ca9add6c","username":"chenchen"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-22 15:36:42","username":"chenchen"}
+{"level":"info","message":"登录成功","timestamp":"2026-01-22 15:36:42","userId":"5939db75-cce9-4874-b0be-8b41ca9add6c","username":"chenchen"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-22 15:37:43"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-22 15:37:44"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-22 15:37:43"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-22 15:37:44"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-22 15:37:44"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-22 15:37:44"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-22 15:37:44"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-22 15:37:44"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-22 15:37:47"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-22 15:45:27"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-22 15:45:27"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-22 15:45:27"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-22 15:45:27"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-22 15:45:29"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-22 15:45:29"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-22 15:45:29"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-22 15:45:29"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-22 15:45:29"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-22 15:45:34"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-22 15:45:34"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-22 15:45:34"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-22 15:45:34"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-22 15:45:34"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-22 15:45:34"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-22 15:45:34"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-22 15:45:34"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-22 15:45:41"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-22 15:45:53"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-22 15:45:53"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-22 15:45:53"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-22 15:45:53"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-22 15:45:53"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-22 15:45:53"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-22 15:45:53"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-22 15:45:54"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-22 15:46:01"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-22 15:46:02"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-22 15:46:02"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-22 15:46:02"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-22 15:46:02"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-22 15:46:01"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-22 15:46:02"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-22 15:46:02"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-22 15:46:10"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-22 15:46:10"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-22 15:46:10"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-22 15:46:10"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-22 15:46:10"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-22 15:46:10"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-22 15:46:10"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-22 15:46:10"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-22 15:46:13"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-22 15:46:32"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-22 15:46:33"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-22 15:46:33"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-22 15:46:33"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-22 15:46:33"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-22 15:46:32"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-22 15:46:33"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-22 15:46:33"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-22 15:46:38"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-22 15:47:04"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-22 15:47:04"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-22 15:47:04"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-22 15:47:04"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-22 15:47:04"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-22 15:47:04"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-22 15:47:04"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-22 15:47:04"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-22 15:48:14"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-22 15:48:14"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-22 15:48:14"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-22 15:48:14"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-22 15:48:14"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-22 15:48:14"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-22 15:48:14"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-22 15:48:14"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-22 21:05:46"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-22 21:05:46"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-22 21:05:47"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-22 21:05:47"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-22 21:05:47"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-22 21:05:47"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-22 21:05:47"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-22 21:05:47"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-25 19:51:14"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-25 19:51:23"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-25 19:51:23"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-25 19:51:23"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-25 19:51:23"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-25 20:13:46","username":"chenchen"}
+{"level":"info","message":"登录成功","timestamp":"2026-01-25 20:13:46","userId":"5939db75-cce9-4874-b0be-8b41ca9add6c","username":"chenchen"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-25 20:14:28"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-25 20:14:29"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-25 20:14:29"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-25 20:14:29"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-25 20:14:29"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-25 20:14:31"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-25 20:14:32"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-25 20:14:32"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-25 20:14:32"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-25 20:14:32"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-25 20:14:41"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-25 20:15:00"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-25 20:15:00"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-25 20:15:00"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-25 20:15:00"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-25 20:15:00"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-25 20:15:03"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-25 20:15:03"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-25 20:15:03"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-25 20:15:03"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-25 20:15:03"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-25 20:15:11"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-25 20:15:46","username":"chenchen"}
+{"level":"info","message":"登录成功","timestamp":"2026-01-25 20:15:46","userId":"5939db75-cce9-4874-b0be-8b41ca9add6c","username":"chenchen"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-25 20:15:59","username":"chenchen"}
+{"level":"info","message":"登录成功","timestamp":"2026-01-25 20:15:59","userId":"5939db75-cce9-4874-b0be-8b41ca9add6c","username":"chenchen"}
+{"ip":"::ffff:127.0.0.1","level":"warn","message":"无效的认证令牌","path":"/messages","timestamp":"2026-01-25 20:18:48"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-25 20:19:41","username":"chenchen"}
+{"level":"info","message":"登录成功","timestamp":"2026-01-25 20:19:41","userId":"5939db75-cce9-4874-b0be-8b41ca9add6c","username":"chenchen"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-25 20:19:42","username":"chenchen"}
+{"level":"info","message":"登录成功","timestamp":"2026-01-25 20:19:42","userId":"5939db75-cce9-4874-b0be-8b41ca9add6c","username":"chenchen"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-25 20:19:43","username":"chenchen"}
+{"level":"info","message":"登录成功","timestamp":"2026-01-25 20:19:43","userId":"5939db75-cce9-4874-b0be-8b41ca9add6c","username":"chenchen"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-25 20:19:43","username":"chenchen"}
+{"level":"info","message":"登录成功","timestamp":"2026-01-25 20:19:43","userId":"5939db75-cce9-4874-b0be-8b41ca9add6c","username":"chenchen"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-25 20:19:43","username":"chenchen"}
+{"level":"info","message":"登录成功","timestamp":"2026-01-25 20:19:43","userId":"5939db75-cce9-4874-b0be-8b41ca9add6c","username":"chenchen"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-25 20:19:44","username":"chenchen"}
+{"level":"info","message":"登录成功","timestamp":"2026-01-25 20:19:44","userId":"5939db75-cce9-4874-b0be-8b41ca9add6c","username":"chenchen"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-25 20:19:44","username":"chenchen"}
+{"level":"info","message":"登录成功","timestamp":"2026-01-25 20:19:44","userId":"5939db75-cce9-4874-b0be-8b41ca9add6c","username":"chenchen"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-25 20:24:33"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-25 20:24:33"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-25 20:24:34"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-25 20:24:53","username":"chenchen"}
+{"level":"info","message":"登录成功","timestamp":"2026-01-25 20:24:53","userId":"5939db75-cce9-4874-b0be-8b41ca9add6c","username":"chenchen"}
+{"level":"warn","message":"资源未找到: GET /api/users/login","timestamp":"2026-01-25 20:26:31"}
+{"level":"info","message":"GET /api/users/login 404 1ms","timestamp":"2026-01-25 20:26:31"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-25 20:27:14","username":"chenchen"}
+{"level":"info","message":"登录成功","timestamp":"2026-01-25 20:27:14","userId":"5939db75-cce9-4874-b0be-8b41ca9add6c","username":"chenchen"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-25 21:21:43"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-25 21:21:44"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-25 21:21:44"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-25 21:21:44"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-25 21:21:44"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-25 21:21:43"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-25 21:21:44"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-25 21:21:44"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-25 21:22:12"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-25 21:22:12"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-25 21:22:12"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-25 21:39:17","username":"2106430121"}
+{"level":"info","message":"登录成功","timestamp":"2026-01-25 21:39:17","userId":"10e399bc-283b-4d3c-bde7-237fafc6c474","username":"2106430121"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-25 21:59:46"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-25 21:59:46"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-25 21:59:46"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-25 21:59:46"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-25 21:59:46"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-25 21:59:46"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-25 21:59:46"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-25 21:59:46"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-25 21:59:46"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-25 21:59:46"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-25 21:59:46"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-25 22:00:52"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-25 22:00:52"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-25 22:00:52"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-25 22:00:52"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-25 22:00:52"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-25 22:00:52"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-25 22:00:52"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-25 22:00:52"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-25 22:00:52"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-25 22:00:52"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-25 22:00:52"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-25 22:01:47"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-25 22:01:47"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-25 22:01:46"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-25 22:01:47"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-25 22:01:46"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-25 22:01:47"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-25 22:01:47"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-25 22:01:47"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-25 22:01:47"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-25 22:01:47"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-25 22:01:47"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-25 22:02:03"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-25 22:02:03"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-25 22:02:03"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-25 22:02:03"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-25 22:02:03"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-25 22:02:03"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-25 22:02:03"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-25 22:02:03"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-25 22:02:03"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-25 22:02:03"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-25 22:02:03"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-25 22:02:18"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-25 22:02:19"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-25 22:02:18"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-25 22:02:19"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-25 22:02:19"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-25 22:02:19"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-25 22:02:19"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-25 22:02:19"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-25 22:02:19"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-25 22:02:19"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-25 22:02:19"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-25 22:03:14"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-25 22:03:14"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-25 22:03:14"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-25 22:03:14"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-25 22:03:14"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-25 22:03:14"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-25 22:03:14"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-25 22:03:14"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-25 22:03:14"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-25 22:03:14"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-25 22:03:14"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-25 22:06:28"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-25 22:06:29"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-25 22:06:29"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-25 22:07:10"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-25 22:07:11"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-25 22:07:11"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-25 22:07:11"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-25 22:07:11"}
+{"level":"warn","message":"资源未找到: GET /api/api/seats/admin/reservations?limit=20&page=1&date=2026-01-25&timeSlot=morning","timestamp":"2026-01-25 22:08:57"}
+{"level":"info","message":"GET /api/api/seats/admin/reservations?limit=20&page=1&date=2026-01-25&timeSlot=morning 404 1ms","timestamp":"2026-01-25 22:08:57"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-25 22:10:37"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-25 22:10:37"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-25 22:10:37"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-25 22:10:37"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-25 22:10:37"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-25 22:10:36"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-25 22:10:37"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-25 22:10:36"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-25 22:10:37"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-25 22:10:37"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-25 22:10:37"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-27 14:15:25"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-27 14:15:44"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-27 14:15:54"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-27 14:15:54"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-27 14:15:54"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-27 14:15:54"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-27 14:15:54"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-27 14:15:54"}
+{"level":"warn","message":"资源未找到: GET /?ide_webview_request_time=1769494556270","timestamp":"2026-01-27 14:15:56"}
+{"level":"info","message":"GET /?ide_webview_request_time=1769494556270 404 3ms","timestamp":"2026-01-27 14:15:56"}
+{"level":"warn","message":"资源未找到: GET /@vite/client","timestamp":"2026-01-27 14:15:56"}
+{"level":"info","message":"GET /@vite/client 404 1ms","timestamp":"2026-01-27 14:15:56"}
+{"level":"warn","message":"资源未找到: GET /?ide_webview_request_time=1769494556270","timestamp":"2026-01-27 14:20:46"}
+{"level":"info","message":"GET /?ide_webview_request_time=1769494556270 404 1ms","timestamp":"2026-01-27 14:20:46"}
+{"level":"warn","message":"资源未找到: GET /@vite/client","timestamp":"2026-01-27 14:20:46"}
+{"level":"info","message":"GET /@vite/client 404 1ms","timestamp":"2026-01-27 14:20:46"}
+{"level":"warn","message":"资源未找到: GET /?ide_webview_request_time=1769494556270","timestamp":"2026-01-27 14:20:49"}
+{"level":"info","message":"GET /?ide_webview_request_time=1769494556270 404 1ms","timestamp":"2026-01-27 14:20:49"}
+{"level":"warn","message":"资源未找到: GET /@vite/client","timestamp":"2026-01-27 14:20:49"}
+{"level":"info","message":"GET /@vite/client 404 0ms","timestamp":"2026-01-27 14:20:49"}
+{"body":{},"error":"SQLITE_ERROR: no such column: lateSeatReservations","headers":{"accept":"application/json, text/plain, */*","accept-encoding":"gzip, deflate, br, zstd","accept-language":"zh-CN","authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjEwZTM5OWJjLTI4M2ItNGQzYy1iZGU3LTIzN2ZhZmM2YzQ3NCIsInVzZXJuYW1lIjoiMjEwNjQzMDEyMSIsInJvbGUiOiJzdHVkZW50IiwiaWF0IjoxNzY5MzQ4MzU3LCJleHAiOjE3Njk5NTMxNTd9.1221UtNmmv6xKWscV1se9KiPj1xOWhA5GeBSrviebII","cache-control":"no-cache","connection":"close","host":"localhost:3001","referer":"http://localhost:3003/user/profile","sec-ch-ua":"\"Not)A;Brand\";v=\"8\", \"Chromium\";v=\"138\"","sec-ch-ua-mobile":"?0","sec-ch-ua-platform":"\"Windows\"","sec-fetch-dest":"empty","sec-fetch-mode":"cors","sec-fetch-site":"same-origin","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) TraeCN/1.104.3 Chrome/138.0.7204.251 Electron/37.6.1 Safari/537.36"},"level":"error","message":"服务器内部错误","method":"GET","stack":"Error\n    at Database.<anonymous> (G:\\大学图书馆管理系统Vue\\backend\\node_modules\\sequelize\\lib\\dialects\\sqlite\\query.js:185:27)\n    at G:\\大学图书馆管理系统Vue\\backend\\node_modules\\sequelize\\lib\\dialects\\sqlite\\query.js:183:50\n    at new Promise (<anonymous>)\n    at Query.run (G:\\大学图书馆管理系统Vue\\backend\\node_modules\\sequelize\\lib\\dialects\\sqlite\\query.js:183:12)\n    at G:\\大学图书馆管理系统Vue\\backend\\node_modules\\sequelize\\lib\\sequelize.js:315:28\n    at async SQLiteQueryInterface.select (G:\\大学图书馆管理系统Vue\\backend\\node_modules\\sequelize\\lib\\dialects\\abstract\\query-interface.js:407:12)\n    at async User.findAll (G:\\大学图书馆管理系统Vue\\backend\\node_modules\\sequelize\\lib\\model.js:1140:21)\n    at async User.findOne (G:\\大学图书馆管理系统Vue\\backend\\node_modules\\sequelize\\lib\\model.js:1240:12)\n    at async User.findByPk (G:\\大学图书馆管理系统Vue\\backend\\node_modules\\sequelize\\lib\\model.js:1221:12)\n    at async G:\\大学图书馆管理系统Vue\\backend\\routes\\userRoutes.js:140:16","timestamp":"2026-01-27 14:21:11","url":"/api/users/profile"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-27 14:23:49"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-27 14:23:49"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-27 14:24:17"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-27 14:24:33"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-27 14:24:34"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-27 14:24:34"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-27 14:24:48"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-27 14:24:48"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-27 14:24:48"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-27 14:24:56"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-27 14:24:56"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-27 14:24:56"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-27 14:25:28"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-27 14:25:28"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-27 14:25:28"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-27 14:25:28"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-27 14:25:28"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-27 14:34:43"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-27 14:34:44"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-27 14:34:44"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-27 14:34:44"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-27 14:34:44"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-27 14:42:49","username":"chenchen"}
+{"level":"info","message":"登录成功","timestamp":"2026-01-27 14:42:49","userId":"5939db75-cce9-4874-b0be-8b41ca9add6c","username":"chenchen"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-27 14:47:50","username":"2106430110"}
+{"level":"info","message":"登录成功","timestamp":"2026-01-27 14:47:50","userId":"452d75dc-e8bc-46a4-a194-331b2f145443","username":"2106430110"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-27 14:47:54","username":"chenchen"}
+{"level":"info","message":"登录成功","timestamp":"2026-01-27 14:47:54","userId":"5939db75-cce9-4874-b0be-8b41ca9add6c","username":"chenchen"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-27 15:22:13","username":"2106430121"}
+{"level":"info","message":"登录成功","timestamp":"2026-01-27 15:22:13","userId":"10e399bc-283b-4d3c-bde7-237fafc6c474","username":"2106430121"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-27 15:41:55"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-27 15:41:56"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-27 15:41:56"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-27 15:41:55"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-27 15:41:56"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-27 15:41:56"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-27 15:41:56"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-27 15:41:56"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-27 15:41:56"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-27 15:41:56"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-27 15:41:56"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-27 15:43:38"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-27 15:43:38"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-27 15:43:38"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-27 15:43:38"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-27 15:43:38"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-27 15:43:37"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-27 15:43:37"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-27 15:43:38"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-27 15:43:38"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-27 15:43:38"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-27 15:43:38"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-27 15:52:58","username":"2106430110"}
+{"level":"info","message":"登录成功","timestamp":"2026-01-27 15:52:58","userId":"452d75dc-e8bc-46a4-a194-331b2f145443","username":"2106430110"}
+{"level":"warn","message":"资源未找到: POST /api/messages","timestamp":"2026-01-27 16:02:10"}
+{"level":"info","message":"POST /api/messages 404 1ms","timestamp":"2026-01-27 16:02:10"}
+{"level":"warn","message":"资源未找到: GET /api/users?page=1&limit=10","timestamp":"2026-01-27 16:03:16"}
+{"level":"info","message":"GET /api/users?page=1&limit=10 404 1ms","timestamp":"2026-01-27 16:03:16"}
+{"level":"warn","message":"资源未找到: POST /api/messages","timestamp":"2026-01-27 16:03:36"}
+{"level":"info","message":"POST /api/messages 404 1ms","timestamp":"2026-01-27 16:03:36"}
+{"level":"warn","message":"资源未找到: GET /api/users?page=1&limit=10","timestamp":"2026-01-27 16:04:28"}
+{"level":"info","message":"GET /api/users?page=1&limit=10 404 1ms","timestamp":"2026-01-27 16:04:28"}
+{"level":"warn","message":"资源未找到: GET /api/users?page=1&limit=10","timestamp":"2026-01-27 16:21:55"}
+{"level":"info","message":"GET /api/users?page=1&limit=10 404 1ms","timestamp":"2026-01-27 16:21:55"}
+{"level":"warn","message":"资源未找到: GET /api/users?page=1&limit=10","timestamp":"2026-01-27 16:22:10"}
+{"level":"info","message":"GET /api/users?page=1&limit=10 404 1ms","timestamp":"2026-01-27 16:22:10"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-27 16:22:33","username":"chenchen"}
+{"level":"info","message":"登录成功","timestamp":"2026-01-27 16:22:33","userId":"5939db75-cce9-4874-b0be-8b41ca9add6c","username":"chenchen"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-27 16:22:34","username":"chenchen"}
+{"level":"info","message":"登录成功","timestamp":"2026-01-27 16:22:34","userId":"5939db75-cce9-4874-b0be-8b41ca9add6c","username":"chenchen"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-27 16:22:34","username":"chenchen"}
+{"level":"info","message":"登录成功","timestamp":"2026-01-27 16:22:34","userId":"5939db75-cce9-4874-b0be-8b41ca9add6c","username":"chenchen"}
+{"level":"warn","message":"资源未找到: GET /api/users?page=1&limit=10","timestamp":"2026-01-27 16:22:36"}
+{"level":"info","message":"GET /api/users?page=1&limit=10 404 1ms","timestamp":"2026-01-27 16:22:36"}
+{"bookId":"1160b1db-bc1a-4327-aba7-4a7141430ad3","borrowRecordId":"4269a420-b81e-4ea9-83a3-64a2cd5d811a","level":"info","message":"借书成功","timestamp":"2026-01-27 16:54:19","userId":"452d75dc-e8bc-46a4-a194-331b2f145443"}
+{"borrowRecordId":"4269a420-b81e-4ea9-83a3-64a2cd5d811a","level":"info","message":"还书申请已提交","timestamp":"2026-01-27 16:59:03","userId":"452d75dc-e8bc-46a4-a194-331b2f145443"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-27 17:07:48"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-27 17:08:05"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-27 17:07:48"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-27 17:07:48"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-27 17:08:05"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-27 17:08:05"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-27 17:08:05"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-27 17:08:05"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-27 17:08:05"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-27 17:08:05"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-27 17:08:05"}
+{"borrowRecordId":"4269a420-b81e-4ea9-83a3-64a2cd5d811a","lateFee":0,"level":"info","message":"还书确认成功","overdueDays":0,"timestamp":"2026-01-27 17:27:32"}
+{"bookId":"d3dc7413-caa9-4da4-80d0-a7d05cad74fb","borrowRecordId":"6e797046-30e5-4508-8596-4e238e79b50d","level":"info","message":"借书成功","timestamp":"2026-01-27 17:46:46","userId":"452d75dc-e8bc-46a4-a194-331b2f145443"}
+{"bookId":"a98106ba-256f-40f4-86a4-9c63df512710","borrowRecordId":"6c0b2e98-1ef2-4859-8b0f-86d52b237299","level":"info","message":"借书成功","timestamp":"2026-01-27 17:47:04","userId":"452d75dc-e8bc-46a4-a194-331b2f145443"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-30 16:23:10"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-30 16:23:48"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-30 16:23:48"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-30 16:23:48"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-30 16:23:48"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-30 16:25:11","username":"chenchen"}
+{"level":"info","message":"登录成功","timestamp":"2026-01-30 16:25:12","userId":"5939db75-cce9-4874-b0be-8b41ca9add6c","username":"chenchen"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-30 16:27:27","username":"2106430110"}
+{"level":"info","message":"登录成功","timestamp":"2026-01-30 16:27:27","userId":"452d75dc-e8bc-46a4-a194-331b2f145443","username":"2106430110"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-30 16:28:16","username":"2106430120"}
+{"level":"info","message":"用户不存在","timestamp":"2026-01-30 16:28:16","username":"2106430120"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-30 16:28:19","username":"2106430121"}
+{"level":"info","message":"登录成功","timestamp":"2026-01-30 16:28:19","userId":"10e399bc-283b-4d3c-bde7-237fafc6c474","username":"2106430121"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-30 16:39:03","username":"2106430110"}
+{"level":"info","message":"登录成功","timestamp":"2026-01-30 16:39:03","userId":"452d75dc-e8bc-46a4-a194-331b2f145443","username":"2106430110"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-30 16:39:19","username":"chenchen"}
+{"level":"info","message":"登录成功","timestamp":"2026-01-30 16:39:19","userId":"5939db75-cce9-4874-b0be-8b41ca9add6c","username":"chenchen"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-30 16:56:30","username":"2106430120"}
+{"level":"info","message":"用户不存在","timestamp":"2026-01-30 16:56:30","username":"2106430120"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-30 16:56:35","username":"2106430120"}
+{"level":"info","message":"用户不存在","timestamp":"2026-01-30 16:56:35","username":"2106430120"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-30 16:56:40","username":"2106430121"}
+{"level":"info","message":"登录成功","timestamp":"2026-01-30 16:56:40","userId":"10e399bc-283b-4d3c-bde7-237fafc6c474","username":"2106430121"}
+{"borrowRecordId":"6c0b2e98-1ef2-4859-8b0f-86d52b237299","lateFee":0,"level":"info","message":"还书确认成功","overdueDays":0,"timestamp":"2026-01-30 17:08:14"}
+{"borrowRecordId":"6e797046-30e5-4508-8596-4e238e79b50d","lateFee":0,"level":"info","message":"还书确认成功","overdueDays":0,"timestamp":"2026-01-30 17:08:16"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-30 17:09:02","username":"chenchen"}
+{"level":"info","message":"登录成功","timestamp":"2026-01-30 17:09:02","userId":"5939db75-cce9-4874-b0be-8b41ca9add6c","username":"chenchen"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-30 17:13:54"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-30 17:13:55"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-30 17:13:55"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-30 17:13:55"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-30 17:13:55"}
+{"bookId":"d000817b-9423-4857-99a1-2032582417cb","level":"info","message":"图书预约成功","reservationId":"ce181b00-6152-4e20-8f7e-7dcb5f1cfb2c","timestamp":"2026-01-30 17:16:03","userId":"10e399bc-283b-4d3c-bde7-237fafc6c474"}
+{"level":"info","message":"图书预约已取消","reservationId":"ce181b00-6152-4e20-8f7e-7dcb5f1cfb2c","timestamp":"2026-01-30 17:28:25","userId":"10e399bc-283b-4d3c-bde7-237fafc6c474"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-30 17:38:55"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-30 17:38:56"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-30 17:38:56"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-30 17:38:56"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-30 17:38:56"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-30 17:40:31"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-30 17:40:31"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-30 17:40:31"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-30 17:40:31"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-30 17:40:31"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-30 17:40:43","username":"2106430121"}
+{"level":"info","message":"登录成功","timestamp":"2026-01-30 17:40:43","userId":"10e399bc-283b-4d3c-bde7-237fafc6c474","username":"2106430121"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-30 17:40:56","username":"2106430121"}
+{"level":"info","message":"登录成功","timestamp":"2026-01-30 17:40:56","userId":"10e399bc-283b-4d3c-bde7-237fafc6c474","username":"2106430121"}
+{"level":"warn","message":"资源未找到: GET /api/users/login","timestamp":"2026-01-30 17:40:56"}
+{"level":"info","message":"GET /api/users/login 404 0ms","timestamp":"2026-01-30 17:40:56"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"登录请求开始","timestamp":"2026-01-30 17:43:56","username":"2106430121"}
+{"level":"info","message":"登录成功","timestamp":"2026-01-30 17:43:56","userId":"10e399bc-283b-4d3c-bde7-237fafc6c474","username":"2106430121"}
+{"bookId":"d000817b-9423-4857-99a1-2032582417cb","level":"info","message":"图书预约成功","reservationId":"4c27d6f8-5ba8-46dd-9829-f0317230200b","timestamp":"2026-01-30 17:44:25","userId":"10e399bc-283b-4d3c-bde7-237fafc6c474"}
+{"level":"info","message":"图书预约已取消","reservationId":"4c27d6f8-5ba8-46dd-9829-f0317230200b","timestamp":"2026-01-30 17:57:29","userId":"10e399bc-283b-4d3c-bde7-237fafc6c474"}
+{"bookId":"d000817b-9423-4857-99a1-2032582417cb","level":"info","message":"图书预约成功","reservationId":"1d8f43c0-71ec-4f9e-af32-3bfaa228a936","timestamp":"2026-01-30 18:03:53","userId":"10e399bc-283b-4d3c-bde7-237fafc6c474"}
+{"level":"info","message":"图书预约已取消","reservationId":"1d8f43c0-71ec-4f9e-af32-3bfaa228a936","timestamp":"2026-01-30 18:07:25","userId":"10e399bc-283b-4d3c-bde7-237fafc6c474"}
+{"bookId":"d000817b-9423-4857-99a1-2032582417cb","borrowRecordId":"78cbb496-288b-43bb-8599-e3cea30b7c22","level":"info","message":"借书成功","timestamp":"2026-01-30 18:07:33","userId":"10e399bc-283b-4d3c-bde7-237fafc6c474"}
+{"borrowRecordId":"78cbb496-288b-43bb-8599-e3cea30b7c22","level":"info","message":"还书申请已提交","timestamp":"2026-01-30 19:29:30","userId":"10e399bc-283b-4d3c-bde7-237fafc6c474"}
+{"borrowRecordId":"78cbb496-288b-43bb-8599-e3cea30b7c22","lateFee":0,"level":"info","message":"还书确认成功","overdueDays":0,"timestamp":"2026-01-30 19:29:48"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-30 20:17:31"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-30 20:17:32"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-30 20:17:32"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-30 20:17:32"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-30 20:17:32"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-30 20:19:45"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-30 20:19:45"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-30 20:19:45"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-30 20:19:45"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-30 20:19:45"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-30 20:20:27"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-30 20:20:27"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-30 20:20:27"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-30 20:20:27"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-30 20:20:27"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-30 20:20:58"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-30 20:20:58"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-30 20:20:58"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-30 20:20:58"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-30 20:20:58"}
+{"level":"info","message":"🔌 正在使用SQLite数据库","timestamp":"2026-01-31 17:50:00"}
+{"level":"info","message":"数据库连接成功！","timestamp":"2026-01-31 17:50:47"}
+{"level":"info","message":"数据库模型同步完成","timestamp":"2026-01-31 17:50:47"}
+{"level":"info","message":"服务器运行在 http://localhost:3001","timestamp":"2026-01-31 17:50:47"}
+{"level":"info","message":"API文档地址: http://localhost:3001/api/health","timestamp":"2026-01-31 17:50:47"}

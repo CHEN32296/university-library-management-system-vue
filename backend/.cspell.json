@@ -1,0 +1,16 @@
+{
+  "version": "0.2",
+  "words": [
+    "Zakas",
+    "Matthes",
+    "Horstmann",
+    "CSDN",
+    "AIGC",
+    "ACDU"
+  ],
+  "ignorePaths": [
+    "node_modules",
+    "*.log",
+    "*.db"
+  ]
+}

@@ -1,0 +1,1 @@
+import{a as e}from"./api-BNXqLyGz.js";const s=o=>e.get("/books/search",{params:o}),t=o=>e.get(`/books/${o}`),a=()=>e.get("/books/popular"),n=()=>e.get("/books/categories"),c=o=>e.get("/borrow/reservations",{params:o}),g=o=>e.delete(`/borrow/reservations/${o}`);export{n as a,t as b,c,g as d,a as g,s};

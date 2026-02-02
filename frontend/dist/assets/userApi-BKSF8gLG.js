@@ -1,0 +1,1 @@
+import{a as s}from"./api-BNXqLyGz.js";const o=(r,e)=>s.post("/users/login",{username:r,password:e}),n=r=>s.post("/users/register",r),u=()=>s.get("/users/profile"),a=r=>s.put("/users/profile",r),p=(r,e)=>s.put("/users/change-password",{oldPassword:r,newPassword:e});export{p as c,u as g,o as l,n as r,a as u};

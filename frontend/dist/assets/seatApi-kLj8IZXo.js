@@ -1,0 +1,1 @@
+import{a as s}from"./api-BNXqLyGz.js";const n=e=>s.get("/seats",{params:e}),o=(e,t,r)=>s.post("/seats/reserve",{seatId:e,date:t,timeSlot:r}),i=e=>s.get("/seats/user/reservations",{params:e}),c=e=>s.post(`/seats/reservations/${e}/signin`),v=(e,t=!1)=>s.delete(`/seats/reservations/${e}`,{params:{isNoSignin:t}});export{n as a,v as c,i as g,o as r,c as s};
